@@ -1,0 +1,33 @@
+<view class="container">
+  <view class="card input-card">
+    <input
+      class="task-input"
+      placeholder="输入任务内容，回车添加"
+      value="{{newTask}}"
+      bindinput="onInput"
+      confirm-type="done"
+      bindconfirm="addTask"
+    />
+    <button class="add-btn" bindtap="addTask">添加</button>
+  </view>
+
+  <view class="card tabs">
+    <view class="tab {{filter==='all'?'active':''}}" data-filter="all" bindtap="changeFilter">全部</view>
+    <view class="tab {{filter==='todo'?'active':''}}" data-filter="todo" bindtap="changeFilter">待办</view>
+    <view class="tab {{filter==='done'?'active':''}}" data-filter="done" bindtap="changeFilter">已完成</view>
+  </view>
+
+  <view class="summary">共 {{tasks.length}} 项，已完成 {{completedCount}} 项</view>
+
+  <view wx:if="{{displayTasks.length > 0}}" class="task-list">
+    <view wx:for="{{displayTasks}}" wx:key="id" class="card task-item">
+      <view class="task-main" data-id="{{item.id}}" bindtap="toggleTask">
+        <view class="checkbox {{item.done?'checked':''}}">{{item.done?'✓':''}}</view>
+        <text class="task-text {{item.done?'done':''}}">{{item.title}}</text>
+      </view>
+      <button class="delete-btn" size="mini" type="warn" data-id="{{item.id}}" bindtap="deleteTask">删除</button>
+    </view>
+  </view>
+
+  <view wx:else class="empty">当前没有任务，快添加一个吧～</view>
+</view>
