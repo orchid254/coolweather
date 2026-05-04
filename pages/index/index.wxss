@@ -1,0 +1,103 @@
+.container {
+  padding: 24rpx;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 20rpx;
+  box-shadow: 0 12rpx 30rpx rgba(15, 23, 42, 0.06);
+  margin-bottom: 20rpx;
+}
+
+.input-card {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.task-input {
+  flex: 1;
+  background: #f1f5f9;
+  border-radius: 14rpx;
+  padding: 18rpx;
+}
+
+.add-btn {
+  background: #2563eb;
+  color: white;
+  font-size: 28rpx;
+  padding: 0 24rpx;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tab {
+  flex: 1;
+  text-align: center;
+  padding: 14rpx 0;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.tab.active {
+  color: #2563eb;
+  border-bottom: 4rpx solid #2563eb;
+}
+
+.summary {
+  color: #475569;
+  font-size: 26rpx;
+  margin: 8rpx 0 16rpx;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task-main {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.checkbox {
+  width: 36rpx;
+  height: 36rpx;
+  border: 2rpx solid #94a3b8;
+  border-radius: 9999rpx;
+  margin-right: 16rpx;
+  text-align: center;
+  line-height: 32rpx;
+  color: white;
+  font-size: 24rpx;
+}
+
+.checkbox.checked {
+  background: #16a34a;
+  border-color: #16a34a;
+}
+
+.task-text {
+  font-size: 30rpx;
+}
+
+.task-text.done {
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  margin-left: 16rpx;
+}
+
+.empty {
+  text-align: center;
+  color: #94a3b8;
+  margin-top: 80rpx;
+}
